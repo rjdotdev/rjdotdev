@@ -1,6 +1,6 @@
 {
- "total": 3414,
- "active": 80,
+ "total": 3803,
+ "active": 82,
  "best": {
   "date": "2026-11-24",
   "row": 2,
@@ -8,16 +8,16 @@
   "level": 4,
   "count": 665
  },
- "streak": 22,
+ "streak": 24,
  "repos": 24,
  "following": 2,
  "followers": 3,
  "uptime": "1Y 11M",
- "stamp": "20261203",
- "rakazo_merged": 266,
+ "stamp": "20261204",
+ "rakazo_merged": 268,
  "stars": {
-  "openclaw/openclaw": 395587,
-  "volcengine/OpenViking": 43155,
-  "elie222/rakazo": 10838
+  "openclaw/openclaw": 395634,
+  "volcengine/OpenViking": 43187,
+  "elie222/rakazo": 10958
  }
 }
