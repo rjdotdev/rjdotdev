@@ -1,5 +1,5 @@
 {
- "total": 5527,
+ "total": 5568,
  "active": 98,
  "best": {
   "date": "2026-12-18",
@@ -13,11 +13,11 @@
  "following": 1,
  "followers": 4,
  "uptime": "2Y 0M",
- "stamp": "20261228",
+ "stamp": "20261229",
  "rakazo_merged": 306,
  "stars": {
-  "openclaw/openclaw": 396961,
-  "volcengine/OpenViking": 44183,
-  "elie222/rakazo": 12757
+  "openclaw/openclaw": 397014,
+  "volcengine/OpenViking": 44245,
+  "elie222/rakazo": 12814
  }
 }
